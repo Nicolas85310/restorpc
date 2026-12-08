@@ -75,21 +75,25 @@
     .visual-card:before,.visual-card:after { content:""; position:absolute; border:1px solid rgba(255,255,255,.16); border-radius:50%; z-index:0; pointer-events:none; }
     .visual-card:before { width:310px;height:310px;right:-110px;top:-120px; }
     .visual-card:after { width:230px;height:230px;right:-70px;top:-80px; }
-    .visual-stage { height:245px; position:relative; z-index:1; margin:-8px -15px 4px; overflow:hidden; }
+    .visual-stage {
+      height:245px; position:relative; z-index:1; margin:-8px -15px 4px;
+      overflow:hidden; border-radius:20px 20px 0 0;
+    }
     .desk-image {
-      position:absolute; z-index:0; width:116%; height:auto; max-width:none;
-      left:-8%; bottom:-24px; display:block; pointer-events:none;
-      filter:drop-shadow(0 10px 12px rgba(8,18,55,.18));
+      position:absolute; z-index:0; inset:0; display:block;
+      width:100%; height:100%; max-width:none; object-fit:cover;
+      object-position:center 57%; pointer-events:none;
+      border-radius:inherit;
     }
     .device-image {
-      position:absolute; z-index:2; display:block; object-fit:contain; height:auto;
-      filter:drop-shadow(0 9px 11px rgba(8,18,55,.28));
-      /* Même ligne de base pour que les trois appareils reposent sur le plateau. */
-      bottom:47px;
+      position:absolute; z-index:2; display:block; object-fit:contain;
+      height:auto; transform:translateX(-50%);
+      filter:drop-shadow(0 8px 10px rgba(8,18,55,.24));
     }
-    .gaming-pc { left:5%; width:30%; max-height:190px; }
-    .laptop-device { left:32%; width:36%; max-height:142px; }
-    .console-device { right:4%; width:25%; max-height:184px; }
+    /* Trois emplacements équilibrés, avec des intervalles réguliers. */
+    .gaming-pc { left:18.5%; bottom:55px; width:27%; max-height:190px; }
+    .laptop-device { left:50%; bottom:55px; width:27%; max-height:142px; }
+    .console-device { left:81.5%; bottom:67px; width:23%; max-height:172px; }
     .visual-content { position:relative; z-index:3; width:100%; padding-top:5px; }
     .visual-content h2 { font-size:1.55rem; line-height:1.2; max-width:58%; margin:0 0 12px; }
     .visual-content p { color:rgba(255,255,255,.86); max-width:58%; margin:0; }
@@ -166,12 +170,11 @@
       .review-top { align-items:flex-start; flex-direction:column; }
       .brand-logo { width:175px; max-height:58px; }
       .visual-card { padding:16px 16px 19px; min-height:0; border-radius:23px; }
-      .visual-stage { height:205px; margin:-5px -9px 3px; overflow:hidden; }
-      .desk-image { width:124%; left:-12%; bottom:-18px; }
-      .device-image { bottom:35px; }
-      .gaming-pc { left:4%; width:29%; max-height:150px; }
-      .laptop-device { left:31%; width:38%; max-height:112px; }
-      .console-device { right:3%; width:25%; max-height:150px; }
+      .visual-stage { height:205px; margin:-5px -9px 3px; overflow:hidden; border-radius:16px 16px 0 0; }
+      .desk-image { object-position:center 57%; }
+      .gaming-pc { left:18%; bottom:45px; width:27%; max-height:150px; }
+      .laptop-device { left:50%; bottom:45px; width:28%; max-height:112px; }
+      .console-device { left:82%; bottom:55px; width:23%; max-height:138px; }
       .visual-content { padding-top:3px; }
       .visual-content h2 { font-size:1.25rem; max-width:62%; line-height:1.18; margin-bottom:8px; }
       .visual-content p { font-size:.86rem; line-height:1.5; max-width:62%; }
@@ -181,9 +184,9 @@
     }
     @media (max-width:380px) {
       .visual-stage { height:185px; }
-      .gaming-pc { max-height:132px; }
-      .laptop-device { max-height:100px; }
-      .console-device { max-height:132px; }
+      .gaming-pc { max-height:122px; bottom:40px; }
+      .laptop-device { max-height:92px; bottom:40px; }
+      .console-device { max-height:116px; bottom:49px; }
       .visual-content h2 { font-size:1.12rem; }
       .visual-content p { font-size:.8rem; }
       .mini-pills span { font-size:.62rem; padding:6px 7px; }
