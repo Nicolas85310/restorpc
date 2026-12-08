@@ -161,34 +161,24 @@
     }
 }
 
-    @media (max-width:950px) {
-  .navlinks {
-    display:none;
-    position:absolute;
-    top:76px;
-    left:0;
-    right:0;
-    padding:18px 22px 22px;
-    background:#fff;
-    border-bottom:1px solid var(--line);
-    flex-direction:column;
-    align-items:stretch;
-    gap:14px;
-  }
-
-  .navlinks.open {
-    display:flex;
-  }
-
-  .navlinks .nav-cta {
-    text-align:center;
-  }
-
-  .menu-btn {
-    display:block;
-  }
-}
     @media (max-width:850px) {
+      .navlinks {
+        display:none;
+        position:absolute;
+        top:76px;
+        left:0;
+        right:0;
+        padding:18px 22px 22px;
+        background:#fff;
+        border-bottom:1px solid var(--line);
+        flex-direction:column;
+        align-items:stretch;
+        gap:14px;
+      }
+      .navlinks.open { display:flex; }
+      .navlinks .nav-cta { text-align:center; }
+      .menu-btn { display:block; }
+
       .visual-card { min-height:455px; }
       .visual-stage { height:235px; }
       .service-grid { grid-template-columns:repeat(2,1fr); }
@@ -228,17 +218,6 @@
       .visual-content h2 { font-size:1.12rem; }
       .visual-content p { font-size:.8rem; }
       .mini-pills span { font-size:.62rem; padding:6px 7px; }
-    }
-    @media (min-width:851px) {
-      .desk-image {
-        object-position:center 0%;
-      }
-
-      .gaming-pc,
-      .laptop-device,
-      .console-device {
-        bottom:25px;
-      }
     }
   </style>
 </head>
