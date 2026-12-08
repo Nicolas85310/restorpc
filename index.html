@@ -86,7 +86,7 @@
       /* Le PNG comporte une marge transparente : on agrandit légèrement l'image
          pour que le décor atteigne bien les bords de la scène, y compris à gauche. */
       width:116%; height:120%; left:-8%; top:-9%;
-      object-fit:cover; object-position:center 35%; pointer-events:none;
+      object-fit:cover; object-position:center 65%; pointer-events:none;
     }
     .device-image {
       position:absolute; z-index:2; display:block; object-fit:contain;
@@ -153,8 +153,16 @@
     .footer-links a { color:var(--muted); text-decoration:none; }
     .footer-links a:hover { color:var(--purple); }
 
-    @media (max-width:1100px) {
-    .navlinks {
+    @media (max-width:1050px) {
+    .hero-grid,
+    .about-grid {
+        grid-template-columns:1fr;
+        gap:35px;
+    }
+}
+
+    @media (max-width:850px) {
+      .navlinks {
         display:none;
         position:absolute;
         top:76px;
@@ -166,22 +174,11 @@
         flex-direction:column;
         align-items:stretch;
         gap:14px;
-    }
+      }
+      .navlinks.open { display:flex; }
+      .navlinks .nav-cta { text-align:center; }
+      .menu-btn { display:block; }
 
-    .navlinks.open { display:flex; }
-    .navlinks .nav-cta { text-align:center; }
-    .menu-btn { display:block; }
-}
-
-    @media (max-width:1050px) {
-    .hero-grid,
-    .about-grid {
-        grid-template-columns:1fr;
-        gap:35px;
-    }
-}
-
-    @media (max-width:850px) {
       .visual-card { min-height:455px; }
       .visual-stage { height:235px; }
       .service-grid { grid-template-columns:repeat(2,1fr); }
