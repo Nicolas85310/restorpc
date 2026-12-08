@@ -158,11 +158,16 @@
       .navlinks.open { display:flex; }
       .navlinks .nav-cta { text-align:center; }
       .menu-btn { display:block; }
-      .hero-grid,.about-grid { grid-template-columns:1fr; gap:35px; }
+      .about-grid { grid-template-columns:1fr; gap:35px; }
       .visual-card { min-height:455px; }
       .visual-stage { height:235px; }
       .service-grid { grid-template-columns:repeat(2,1fr); }
     }
+
+    @media (max-width:700px) {
+    .hero-grid { grid-template-columns:1fr; gap:35px; }
+    }
+    
     @media (max-width:560px) {
       .wrap { width:min(100% - 30px,1120px); }
       .hero { padding:58px 0 55px; }
